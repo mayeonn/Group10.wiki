@@ -26,7 +26,7 @@
 ## 7) int selectMenu()   
 
 - 선택한 메뉴 번호 리턴   
-![7function](https://user-images.githubusercontent.com/82192918/117559515-faa10c80-b0c0-11eb-8d1b-d54fc70777a3.png)
+![7function](https://user-images.githubusercontent.com/82192918/117560907-009cea80-b0cd-11eb-9683-2919001fa0d5.png)
 - 실행결과
-![7](https://user-images.githubusercontent.com/82192918/117550776-12ef3800-b07d-11eb-835f-3d13845f435c.png)
+![7](https://user-images.githubusercontent.com/82192918/117560927-26c28a80-b0cd-11eb-8122-a82cb29d32f4.png)
 
