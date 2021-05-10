@@ -30,3 +30,12 @@
 - 실행결과
 ![7](https://user-images.githubusercontent.com/82192918/117560927-26c28a80-b0cd-11eb-8122-a82cb29d32f4.png)
 
+## 8) int selectDataNum(Song *s, int count)
+
+- 리스트 수정시 노래 항목들의 번호를 선택할때 필요한 함수
+- 성공시 번호 no를 리턴  
+<img width="385" alt="스크린샷 2021-05-10 오후 7 02 57" src="https://user-images.githubusercontent.com/74174059/117642530-57d0b700-b1c2-11eb-8121-97657ed44789.png">
+
+
+
+
