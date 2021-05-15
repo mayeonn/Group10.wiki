@@ -28,7 +28,7 @@
 - 선택한 메뉴 번호 리턴   
 ![7function](https://user-images.githubusercontent.com/82192918/117560907-009cea80-b0cd-11eb-9683-2919001fa0d5.png)
 - 실행결과
-![7](https://user-images.githubusercontent.com/82192918/117560927-26c28a80-b0cd-11eb-8122-a82cb29d32f4.png)
+<img width="385" src="https://user-images.githubusercontent.com/82192918/117560927-26c28a80-b0cd-11eb-8122-a82cb29d32f4.png">
 
 ## 8) int selectDataNum(Song *s, int count)
 
