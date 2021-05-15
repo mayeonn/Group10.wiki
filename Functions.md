@@ -3,7 +3,7 @@
 - 성공시 1 리턴, main에서 count+=   
 <img width="385" src="https://user-images.githubusercontent.com/82192918/117559512-f70d8580-b0c0-11eb-8c39-88362963d892.png">  
   
--실행결과
+- 실행결과
 <img width="385" src="https://user-images.githubusercontent.com/82192918/117550339-c9055280-b07a-11eb-98be-423e35814d0d.png">
 
 
