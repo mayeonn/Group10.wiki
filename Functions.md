@@ -1,10 +1,24 @@
+## 0) void readSong(Song s)
+- song 하나 출력
+<img width="400" alt="0read함수" src="https://user-images.githubusercontent.com/82192918/118389333-80dec500-b664-11eb-962c-fc8a3c7f9c40.png">  
+
+
+
 ## 1) int addSong(Song *s)
 
 - 성공시 1 리턴, main에서 count+=   
-<img width="385" src="https://user-images.githubusercontent.com/82192918/117559512-f70d8580-b0c0-11eb-8c39-88362963d892.png">  
+<img width="400" alt="1add함수" src="https://user-images.githubusercontent.com/82192918/118389368-a2d84780-b664-11eb-9a31-8378363ce03f.png">
   
 - 실행결과
-<img width="385" src="https://user-images.githubusercontent.com/82192918/117550339-c9055280-b07a-11eb-98be-423e35814d0d.png">
+<img width="400" alt="1add결과" src="https://user-images.githubusercontent.com/82192918/118389370-a5d33800-b664-11eb-810e-66ac87175bf5.png">
+
+
+
+## 2) void listSong(Song *s, int count)
+<img width="400" alt="2list함수" src="https://user-images.githubusercontent.com/82192918/118389413-d5824000-b664-11eb-80ce-49f06ffab0a7.png">  
+
+- 실행결과
+<img width="400" alt="2list결과" src="https://user-images.githubusercontent.com/82192918/118389429-e6cb4c80-b664-11eb-935a-9adfca2da96d.png">
 
 
 ## 3) int updateSong(Song *s)
