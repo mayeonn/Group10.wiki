@@ -27,11 +27,10 @@
 <img width="600" alt="3update함수" src="https://user-images.githubusercontent.com/82192918/118389479-1f6b2600-b665-11eb-9a4e-20fcc2634bc4.png">
   
 - 실행결과  
-(저장된 함수가 없는 경우)  
+
 <img width="600" alt="3update결과2" src="https://user-images.githubusercontent.com/82192918/118389504-33af2300-b665-11eb-88c6-615cc5d18ee0.png">  
 
 
-(저장된 함수가 있는 경우)
 <img width="600" alt="3update결과" src="https://user-images.githubusercontent.com/82192918/118389501-314cc900-b665-11eb-9287-9193b9c1cf8a.png">  
   
 
@@ -71,8 +70,14 @@
 <img width="600" alt="6load함수" src="https://user-images.githubusercontent.com/82192918/118389720-28102c00-b666-11eb-8ef7-f94a16b327a0.png">   
   
 - 실행결과  
+(저장된 함수가 없는 경우)  
+
+
 <img width="600" alt="6load결과" src="https://user-images.githubusercontent.com/82192918/118389715-25153b80-b666-11eb-93f5-061cb03c1cc3.png">  
   
+
+(저장된 함수가 있는 경우)  
+
 
 <img width="600" alt="6load결과2" src="https://user-images.githubusercontent.com/82192918/118389717-27779580-b666-11eb-8cf8-06a56880ff29.png">  
   
