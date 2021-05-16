@@ -1,6 +1,3 @@
-<img src ="https://user-images.githubusercontent.com/74174059/117560786-bb2bed80-b0cb-11eb-99de-1c61de0373fa.jpg" width= "40%">
-
-
 <img src = "https://user-images.githubusercontent.com/74174059/118371018-66193b80-b5e5-11eb-8f84-f3d1c57e5e28.jpg" width= "80%">
 
 ### 🎶나만의 플레이리스트를 만들어보세요!🎶 
@@ -28,11 +25,12 @@
 >>  히즈넷 공지 내용대로 만들어야하는 함수만 구현 (하연 : 1,3,4,7번 혜은 : 8번 함수)  
 
 > 중간 피드백 (05.10 09:00 pm) 
->> 피드백 내용 : 
+>> 피드백 내용 : 따로 수정해야할 부분 없음 
 
 > 3차 개발 (due 05.16 12:00 pm) 
 >> 과제 공지에 올라온 내용 모두 구현 
 >> 프로그램 전체적으로 마무리하기 
+>> 2021.05.16 06:14 am. update by hyeeun : readSong함수 추가, 모든 함수 합쳤을때 문법 에러는 나지 않지만 컴파일 과정에서 signal: segmentation fault (core dumped)라는 에러 발생 
 
 > 마지막 피드백 (05.16 12:00 pm)
 >> 수정 및 보완해야할 부분 : 
