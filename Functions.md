@@ -46,17 +46,18 @@
 <img width="600" alt="4del함수" src="https://user-images.githubusercontent.com/82192918/118389539-6527ee80-b665-11eb-9b06-dc227291c554.png">
   
 - 실행결과  
-<img width="600" alt="4del결과" src="https://user-images.githubusercontent.com/82192918/118389557-740ea100-b665-11eb-93a0-3126a3444554.png">  
-    
 
 <img width="600" alt="4del결과2" src="https://user-images.githubusercontent.com/82192918/118389560-7670fb00-b665-11eb-9014-7dce03ada0fd.png">  
 
+
+<img width="600" alt="4del결과" src="https://user-images.githubusercontent.com/82192918/118389557-740ea100-b665-11eb-93a0-3126a3444554.png">  
+    
 
 
 ## 5) void savePlaylist(Song *s, int count)
 - 현재 플레이리스트를 파일에 저장
 - 다음 프로그램 실행시 저장한 플레이리스트 보존됨
-<img width="600" alt="5save함수" src="https://user-images.githubusercontent.com/82192918/118389663-d8c9fb80-b665-11eb-9331-9532b35402bb.png">  
+<img width="800" alt="5save함수" src="https://user-images.githubusercontent.com/82192918/118389663-d8c9fb80-b665-11eb-9331-9532b35402bb.png">  
   
 - 실행결과  
 <img width="600" alt="5save결과" src="https://user-images.githubusercontent.com/82192918/118389662-d798ce80-b665-11eb-9234-806366894285.png">  
@@ -67,19 +68,19 @@
 ## 6) int loadPlaylist(Song *s)
 - 프로그램 실행 처음에 실행됨
 - 저장된 Song 수를 리턴하여 count에 할당
-<img width="600" alt="6load함수" src="https://user-images.githubusercontent.com/82192918/118389720-28102c00-b666-11eb-8ef7-f94a16b327a0.png">   
+<img width="900" alt="6load함수" src="https://user-images.githubusercontent.com/82192918/118389720-28102c00-b666-11eb-8ef7-f94a16b327a0.png">   
   
 - 실행결과  
 (저장된 함수가 없는 경우)  
 
 
-<img width="600" alt="6load결과" src="https://user-images.githubusercontent.com/82192918/118389715-25153b80-b666-11eb-93f5-061cb03c1cc3.png">  
+<img width="700" alt="6load결과" src="https://user-images.githubusercontent.com/82192918/118389715-25153b80-b666-11eb-93f5-061cb03c1cc3.png">  
   
 
 (저장된 함수가 있는 경우)  
 
 
-<img width="600" alt="6load결과2" src="https://user-images.githubusercontent.com/82192918/118389717-27779580-b666-11eb-8cf8-06a56880ff29.png">  
+<img width="700" alt="6load결과2" src="https://user-images.githubusercontent.com/82192918/118389717-27779580-b666-11eb-8cf8-06a56880ff29.png">  
   
 
 
@@ -87,10 +88,10 @@
 ## 7) int selectMenu()   
 
 - 선택한 메뉴 번호 리턴   
-<img width="600" alt="7menu함수" src="https://user-images.githubusercontent.com/82192918/118389724-29d9ef80-b666-11eb-9fb3-020312d48f58.png">  
+<img width="900" alt="7menu함수" src="https://user-images.githubusercontent.com/82192918/118389724-29d9ef80-b666-11eb-9fb3-020312d48f58.png">  
     
 - 실행결과  
-<img width="600" alt="7menu결과" src="https://user-images.githubusercontent.com/82192918/118389722-29415900-b666-11eb-83a8-4a0cbc9ec2e9.png">  
+<img width="700" alt="7menu결과" src="https://user-images.githubusercontent.com/82192918/118389722-29415900-b666-11eb-83a8-4a0cbc9ec2e9.png">  
   
 
 
