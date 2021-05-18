@@ -47,11 +47,15 @@
   
 - 실행결과  
 
-<img width="600" alt="4del결과2" src="https://user-images.githubusercontent.com/82192918/118389560-7670fb00-b665-11eb-9014-7dce03ada0fd.png">  
-
-
+ 
 <img width="600" alt="4del결과" src="https://user-images.githubusercontent.com/82192918/118389557-740ea100-b665-11eb-93a0-3126a3444554.png">  
-    
+   
+   
+       
+<img width="600" alt="4del결과2" src="https://user-images.githubusercontent.com/82192918/118389560-7670fb00-b665-11eb-9014-7dce03ada0fd.png">
+
+
+
 
 
 ## 5) void savePlaylist(Song *s, int count)
