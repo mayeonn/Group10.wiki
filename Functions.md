@@ -75,13 +75,13 @@
 <img width="900" alt="6load함수" src="https://user-images.githubusercontent.com/82192918/118389720-28102c00-b666-11eb-8ef7-f94a16b327a0.png">   
   
 - 실행결과  
-(저장된 함수가 없는 경우)  
+(저장된 함수가 있는 경우)  
 
 
 <img width="700" alt="6load결과" src="https://user-images.githubusercontent.com/82192918/118389715-25153b80-b666-11eb-93f5-061cb03c1cc3.png">  
   
 
-(저장된 함수가 있는 경우)  
+(저장된 함수가 없는 경우)  
 
 
 <img width="700" alt="6load결과2" src="https://user-images.githubusercontent.com/82192918/118389717-27779580-b666-11eb-8cf8-06a56880ff29.png">  
